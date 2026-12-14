@@ -1,0 +1,23 @@
+using ModelViewMediatorController.Runtime;
+using UnityEngine;
+
+namespace __NAMESPACE__
+{
+    /// <summary>
+    /// Visual part of the __FEATURE__ feature: serialized references only, no game logic.
+    /// </summary>
+    public sealed class __FEATURE__View : View
+    {
+        #region Fields
+        // TODO: add the visual references, e.g.
+        // [Header("__FEATURE__ View Fields")]
+        // [SerializeField] private Button exampleButton;
+        #endregion
+
+        #region Getters
+        // TODO: public Button ExampleButton => exampleButton;
+        #endregion
+
+        // Show()/Hide() call gameObject.SetActive. Override them (e.g. CanvasGroup) if the object must stay active.
+    }
+}

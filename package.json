@@ -1,8 +1,8 @@
 {
   "name": "com.emreemiroglu.modelviewmediatorcontroller",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "displayName": "ModelViewMediatorController",
-  "description": "ModelViewMediatorController is a Unity MVC framework using the Mediator pattern to keep Views focused on visuals. It offers a modular, clean structure through flexible and generic interfaces.",
+  "description": "ModelViewMediatorController is a Unity MVC framework using the Mediator pattern to keep Views focused on visuals. It offers a modular, clean structure through flexible and generic interfaces. Ships with an AI agent skill.",
   "author": {
     "name": "Emre Emiroglu",
     "email": "emirogluemre08@gmail.com",
@@ -15,7 +15,10 @@
     "controller",
     "mvc",
     "pattern",
-    "unity"
+    "unity",
+    "ai",
+    "claude",
+    "skill"
   ],
   "repository": {
     "type": "git",

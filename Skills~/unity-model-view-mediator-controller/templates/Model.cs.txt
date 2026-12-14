@@ -1,0 +1,38 @@
+using ModelViewMediatorController.Runtime;
+
+namespace __NAMESPACE__
+{
+    /// <summary>
+    /// Runtime state and persistence of the __FEATURE__ feature.
+    /// </summary>
+    public sealed class __FEATURE__Model : Model<__FEATURE__Settings>
+    {
+        #region Fields
+        // TODO: runtime state, e.g. private int _value;
+        #endregion
+
+        #region Getters
+        // TODO: public int Value => _value;
+        #endregion
+
+        #region Constructor
+        public __FEATURE__Model(__FEATURE__Settings settings) : base(settings) => LoadData();
+        #endregion
+
+        #region Executes
+        // TODO: state-changing methods that call SaveData(), e.g.
+        // public void SetValue(int value) { _value = value; SaveData(); }
+
+        public override void LoadData()
+        {
+            // TODO: load persisted state; fall back to Settings defaults when nothing is saved.
+            // Leave empty if the feature has nothing to persist.
+        }
+
+        public override void SaveData()
+        {
+            // TODO: persist state. Leave empty if the feature has nothing to persist.
+        }
+        #endregion
+    }
+}
