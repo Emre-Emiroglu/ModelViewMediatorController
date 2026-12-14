@@ -1,0 +1,43 @@
+using UnityEngine;
+using VContainer;
+using VContainer.Unity;
+
+namespace __NAMESPACE__
+{
+    /// <summary>
+    /// Wires the __FEATURE__ feature with VContainer. The mediator must implement IInitializable and IDisposable.
+    /// Move the settings/model registrations to a parent scope if the model is shared across scenes.
+    /// </summary>
+    public sealed class __FEATURE__Scope : LifetimeScope
+    {
+        #region Fields
+        [Header("__FEATURE__ Scope Fields")]
+        [SerializeField] private __FEATURE__Settings settings;
+        [SerializeField] private __FEATURE__View view;
+        #endregion
+
+        #region Bindings
+        protected override void Configure(IContainerBuilder builder)
+        {
+            ModelBindings(builder);
+            ControllerBindings(builder);
+            MediationBindings(builder);
+        }
+
+        private void ModelBindings(IContainerBuilder builder)
+        {
+            builder.RegisterInstance(settings).AsSelf();
+            builder.Register<__FEATURE__Model>(Lifetime.Singleton).AsSelf();
+        }
+
+        private static void ControllerBindings(IContainerBuilder builder) =>
+            builder.Register<__ACTION__Controller>(Lifetime.Singleton).AsSelf();
+
+        private void MediationBindings(IContainerBuilder builder)
+        {
+            builder.RegisterInstance(view).AsSelf();
+            builder.RegisterEntryPoint<__FEATURE__Mediator>().AsSelf();
+        }
+        #endregion
+    }
+}

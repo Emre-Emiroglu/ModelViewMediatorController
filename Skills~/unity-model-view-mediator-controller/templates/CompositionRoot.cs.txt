@@ -1,0 +1,31 @@
+using UnityEngine;
+
+namespace __NAMESPACE__
+{
+    /// <summary>
+    /// Wires the __FEATURE__ feature without a DI container. Put it on its own scene object, not on the view.
+    /// </summary>
+    public sealed class __FEATURE__Installer : MonoBehaviour
+    {
+        #region Fields
+        [Header("__FEATURE__ Installer Fields")]
+        [SerializeField] private __FEATURE__Settings settings;
+        [SerializeField] private __FEATURE__View view;
+        private __FEATURE__Mediator _mediator;
+        #endregion
+
+        #region Core
+        private void Awake()
+        {
+            __FEATURE__Model model = new(settings);
+            __ACTION__Controller __ACTION_CAMEL__Controller = new(model, view);
+
+            _mediator = new __FEATURE__Mediator(model, view, __ACTION_CAMEL__Controller);
+        }
+
+        private void Start() => _mediator.Initialize();
+
+        private void OnDestroy() => _mediator?.Dispose();
+        #endregion
+    }
+}

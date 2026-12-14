@@ -1,0 +1,27 @@
+using ModelViewMediatorController.Runtime;
+
+namespace __NAMESPACE__
+{
+    /// <summary>
+    /// __ACTION__ action of the __FEATURE__ feature.
+    /// </summary>
+    public sealed class __ACTION__Controller : Controller<__FEATURE__Model, __FEATURE__Settings, __FEATURE__View>
+    {
+        #region Constructor
+        public __ACTION__Controller(__FEATURE__Model model, __FEATURE__View view) : base(model, view) { }
+        #endregion
+
+        #region Executes
+        /// <summary>
+        /// TODO: describe the action.
+        /// </summary>
+        /// <param name="parameters">TODO: document order and types, e.g. [0] int amount.</param>
+        public override void Execute(params object[] parameters)
+        {
+            // TODO: read arguments by index with exact casts, e.g.
+            // int amount = parameters is { Length: > 0 } ? (int)parameters[0] : 1;
+            // change Model, update View, fire signals.
+        }
+        #endregion
+    }
+}

@@ -1,0 +1,47 @@
+using ModelViewMediatorController.Runtime;
+// VContainer: add `using System;` and `using VContainer.Unity;`, and `, IInitializable, IDisposable` to the class.
+
+namespace __NAMESPACE__
+{
+    /// <summary>
+    /// Routes __FEATURE__View events and signals to the feature's controllers. No business logic here.
+    /// </summary>
+    public sealed class __FEATURE__Mediator : Mediator<__FEATURE__Model, __FEATURE__Settings, __FEATURE__View>
+    {
+        #region ReadonlyFields
+        private readonly __ACTION__Controller ___ACTION_CAMEL__Controller;
+        #endregion
+
+        #region Constructor
+        public __FEATURE__Mediator(__FEATURE__Model model, __FEATURE__View view,
+            __ACTION__Controller __ACTION_CAMEL__Controller) : base(model, view) =>
+            ___ACTION_CAMEL__Controller = __ACTION_CAMEL__Controller;
+        #endregion
+
+        #region Core
+        public override void Initialize()
+        {
+            base.Initialize(); // subscribes; keep this call
+
+            // TODO: initial view state, delegated to a controller.
+        }
+
+        public override void SetSubscriptions(bool isSubscribed)
+        {
+            // Every subscription needs its exact unsubscription with the same method (no lambdas).
+            if (isSubscribed)
+            {
+                // TODO: View.ExampleButton.onClick.AddListener(OnExampleButtonClicked);
+            }
+            else
+            {
+                // TODO: View.ExampleButton.onClick.RemoveListener(OnExampleButtonClicked);
+            }
+        }
+        #endregion
+
+        #region ButtonReceivers
+        // TODO: private void OnExampleButtonClicked() => ___ACTION_CAMEL__Controller.Execute();
+        #endregion
+    }
+}
