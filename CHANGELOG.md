@@ -15,6 +15,7 @@
 
 ### Fixed
 - README: `IController` interface snippet showed `Execute()`; the actual signature is `Execute(params object[] parameters)`
+- `.unitypackage`: test assembly definitions now reference the Runtime assembly shipped in the package (in 1.0.0 they pointed to a missing GUID, so the tests did not compile)
 
 ### Removed
 - N/A
